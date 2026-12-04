@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="gerenciador">
+        <!-- Irá exibir as botões -->
+    </div>
+
+
+    <script>
+        const gerenciador = document.getElementById("gerenciador")
+        let contador = [0]
+
+        exibir()// chama a função exibir para mostrar a matriz inicial
+
+        for(x = 0; x < 3; x++){
+            contador[x] = [0,0,0]
+        }
+
+        function troca(y,x){// troca o valor da posição da matriz de 0 para 1
+            if(contador[y][x] == 1){// se o valor for 1, troca para 0
+                contador[y][x] = 0// se o valor for 0, troca para 1
+            }else{// se o valor for 0, troca para 1
+                contador[y][x] = 1// se o valor for 0, troca para 1
+            }
+            // contador[y][x] = 1
+            exibir()
+        }
+
+        function exibir(){
+            gerenciador.innerHTML = ""
+            for(x = 0; x < 3; x++){
+                for(y = 0; y < 3; y++){
+                    gerenciador.innerHTML += `<span style="cursor: pointer;"
+                    onclick="troca(${x},${y})">${contador[x][y]}</span>`
+                }
+                gerenciador.innerHTML += `<br>`
+            }
+        }
+    </script>
+</body>
+</html>

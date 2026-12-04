@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 01.12.2026</title>
+</head>
+<body>
+
+    <!-- Mostrar produtos cadastrados -->
+    <div id="mostra-produtos-cadastrados" style="display: inline-block; border-color: black; border-radius: 0.5rem; border-style: solid; padding: 1rem; width: auto;"></div>
+
+    <!-- Botões -->
+    <div>
+        <button onclick="cadastrarProduto()">Cadastrar Produto</button>
+        <button onclick="adicionar10PorCento()">Adicionar 10%</button>
+    </div>
+    
+    <script>
+        var nomeProduto = []
+        var precoProduto = []
+        var produtos = document.getElementById("mostra-produtos-cadastrados")
+
+        function cadastrarProduto(){
+            var quantProdutos = 4
+            for(var x = 0; x < 4; x++){
+                nomeProduto[x] = prompt(`Digite o nome do produto. Você pode adicionar ${quantProdutos}`)
+                precoProduto[x] = prompt('Digite o preço do produto')
+                quantProdutos--
+            }
+            mostrarProdutosePrecos()
+        }
+
+        function adicionar10PorCento(){
+            for(var x = 0; x < 4; x++){
+                precoProduto[x] *= 1.1
+            }
+            mostrarProdutosePrecos()
+        }
+
+        function mostrarProdutosePrecos() {
+            produtos.innerHTML = ``
+            for(var x = 0; x < 4; x++){//Mostra o produto criando uma linha para cada produto cadastrado
+                produtos.innerHTML += `<p id="p${x+1}" style="border-color: black; border-radius: 0.5rem;">${nomeProduto[x]} - ${precoProduto[x]}</p>`
+            }
+        }
+    </script>
+    
+</body>
+</html>

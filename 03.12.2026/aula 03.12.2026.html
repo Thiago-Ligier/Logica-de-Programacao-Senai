@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 03.12.2026</title>
+</head>
+<body>
+    <!-- <div id="botoes">
+        Irá exibir as botões
+    </div> -->
+
+    <div id="contador">
+        <!-- Irá exibir as botões -->
+    </div>
+    
+    <script>
+        const contador = document.getElementById("contador")
+        let count = 0
+        contador.innerHTML = `<h1 style="cursor: pointer;" onclick="maisUm">${count}</h1>`
+
+        function maisUm(){
+            count++
+            contador.innerHTML = `<h1 style="cursor: pointer;" onclick="maisUm()">${count}</h1>`
+        }
+        // const botoes = document.getElementById("botoes")
+
+        // for(i = 0; i < 5; i++){
+        //     botoes.innerHTML += `<button>Botão ${i+1}</button>`
+        // }
+        //  function clique(indice){
+        //     alert(`voce clicou no botão ${indice + 1}`)
+        //  }
+    </script>
+    
+</body>
+</html>
