@@ -1,0 +1,21 @@
+/* configurações globais */
+*{
+    font-family: 'Segoe UI', sans-serif; 
+    /* font-size: 20pt; */
+    color: #fff;
+    background-color: #000;
+    /* background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-a1mD8WexcFUI4pR0WvEh4yCj94QZXP-CuaESUQo8GA&s=10"); */
+    margin: 0;
+}
+
+aside{
+    width: 20%;
+    height: 100vh;
+    background-color: #000;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 1rem;
+}
