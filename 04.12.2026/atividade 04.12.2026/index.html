@@ -6,6 +6,32 @@
     <title>Atividade 04.12.2026</title>
 </head>
 <body>
+    <h1>Atividade 04.12.2026 - SISTEMA DE TRIAGEM E ATENDIMENTO</h1>
+
+    <div id="containerPrincipal" style="display: none;">
+        <div id="senhaEmAtendimento">
+            <!-- mostrar senha em atendimento -->
+        </div>
+        <div id="mostrarrelatorioGeral">
+            <!-- mostrar relatório geral de atendimento -->
+        </div>
+        <div id="desfazerAtendimento ">  
+            <!-- Desfazer atendimento -->     
+        </div>
+        <div id="teste">
+            <!-- teste --> 
+        </div>
+    
+        <button id="chamarProximaSenha" type="button" onclick="chamarProximaSenha()">Chamar Próxima Senha</button>
+        <button id="desfazerAtendimento" type="button" onclick="desfazerAtendimento()">Desfazer Atendimento</button>
+        <button id="encerrarExpediente" type="button" onclick="encerrarExpediente()">Encerrar Expediente</button>
+    </div>
+               
+    <div id="telaInicial" style="display: inline-block;">
+        <h2>Bem-vindo ao Sistema de Triagem e Atendimento</h2>
+        <p>Este sistema gerencia senhas prioritárias e normais, garantindo que as senhas prioritárias sejam atendidas primeiro.</p>
+        <button id="iniciarAtendimento" type="button" onclick="iniciarAtendimento()">Iniciar Atendimento</button>
+    </div>
     
 </body>
 <script src="script.js"></script>
