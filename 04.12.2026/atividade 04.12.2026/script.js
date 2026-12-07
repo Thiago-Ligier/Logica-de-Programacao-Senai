@@ -17,8 +17,6 @@ function iniciarAtendimento(){
 
 // Lógica para chamar o próxima senha, considerando a prioridade das senhas e o tamanho máximo da fila
 function chamarProximaSenha(){
-    // const teste = document.getElementById("teste");
-    // teste.innerHTML = `<br><br><br> <strong>Histórico de atendimentos:</strong> ${historicoAtendimentos}<br><br><br>`; // Exibe a fila de atendimentos no elemento HTML
     if (contPref < 2 && filaPrioritaria.length > 0 && tamanhoFila < MAX_TAMANHO_FILA) {// Verifica se ainda não foram atendidas 2 senhas prioritárias, se há senhas na fila prioritária e se o tamanho da fila é menor que 10
         historicoAtendimentos.push(`${filaPrioritaria[0]}`); // Adiciona a senha atendida ao histórico de atendimentos
         filaPrioritaria.shift(); // Remove a senha atendida da fila prioritária 
@@ -48,8 +46,6 @@ function desfazerAtendimento(){
         alert("Último atendimento desfeito com sucesso!");// Exibe um alerta informando que o último atendimento foi desfeito com sucesso
     }
     else{// Se não houver atendimentos no histórico, exibe uma mensagem informando que não há atendimentos para desfazer
-        // const senhaEmAtendimento = document.getElementById("senhaEmAtendimento");// Seleciona o elemento HTML onde será exibida a mensagem
-        // senhaEmAtendimento.innerHTML = "Não há atendimentos para desfazer.";// Exibe a mensagem no elemento HTML
         alert("Não há atendimentos para desfazer.");// Exibe um alerta informando que não há atendimentos para desfazer
     }
     mostrarRelatorioGeral();// Atualiza o relatório geral de atendimentos após desfazer o último atendimento
