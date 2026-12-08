@@ -8,19 +8,29 @@ filaDeVideos [4] = `https://www.youtube.com/embed/VcjzHMhBtf0?si=sKame1xQmwCx5EI
 var videoEmExecucao = 0;
 var contador = 0;
 
+alert("teste aaaaaaa")
 function proximoVideo() {
-    if(filaDeVideos.length > 6){
+    if(contador < 5){
         videoEmExecucao = contador
         const video = document.getElementById("video");
         video.src = filaDeVideos[videoEmExecucao];
         contador++;
+        if(contador == filaDeVideos.length){
+            contador = 0;
+            // alert("contador recebeu 0")
+        }
     }
-    else{
-        contador = 0;
+    // alert(`Contador: ${contador} | Video em execução: ${videoEmExecucao}`)
+}
+
+function videoAnterior() {
+    if(contador >= 0){
+        contador--
+        if(contador == -1){
+            contador = filaDeVideos.length - 1
+        }
+    videoEmExecucao = contador
     }
-
-
-    // videoEmExecucao = (videoEmExecucao + 1) % filaDeVideos.length;//
-    // const video = document.getElementById("video");
-    // video.src = filaDeVideos[videoEmExecucao];
+    const video = document.getElementById("video")
+    video.src = filaDeVideos[videoEmExecucao]
 }
