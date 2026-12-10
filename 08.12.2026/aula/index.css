@@ -1,0 +1,47 @@
+*{ /*zerar sempre que começar um projeto novo*/
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;/*rola a tela até o local da âncora*/
+}
+
+nav{
+    position: fixed;
+    width: 100vw;
+    display: flex;
+    align-items: center; /*ajusta na vertical*/
+    justify-content: right; /*ajusta na horizontal*/
+    background-color: #212529;
+    
+}
+nav > a{
+    margin: 1rem;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: rgb(49, 53, 52);
+}
+article{
+    padding: 10vh 10vw 0 10vw;/*cima, direita, baixo e esquerda*/
+    scroll-margin-top: 10vh;/*garante que o menu não vai sobrepor o conteudo*/
+}
+article > div{
+    padding-bottom: 2rem;
+}
+
+#cartoes{
+    display: grid;
+    grid-template-columns: 1fr 1fr;/* dita o numero de colunas da grade*/
+}
+
+.card{
+    text-align: center;
+    margin: 1rem;
+    background-color: #212529;
+}
+
+.card > img{
+    width: 150px;
+    height: auto;
+    
+}

@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: #f1f5f8;
+}
+
+#div-img{
+    width: 35rem;
+    size: 10px;
+}
+
+img{
+    border-radius: 20px;
+    position: absolute;
+    left: 2rem;
+    width: inherit;
+    width: 35rem;
+    height: auto;
+}
+#box{
+    padding: 2rem 2rem 0 45vw;
+    padding-left: 45vw;
+    padding-right: 2rem;
+    
+}
+
+#box > nav > ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    background-color: #dae2ec;
+    padding: 1rem;
+    border-radius: 1rem 1rem 0 0;
+}
+
+#box > nav > ul> li{
+    border: 1x solid #000;
+    width: 33.33%;
+    padding: 1rem 0;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#painel{
+    background-color: #fff;
+}
