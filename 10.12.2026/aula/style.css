@@ -49,3 +49,13 @@ img{
 #painel{
     background-color: #fff;
 }
+
+.ativo{
+    background-color: #fff;
+    border: 4x solid #0e65ce;
+    border-radius: 10px;
+}
+
+.ativo:hover{
+    background-color: #3b3535;
+}
